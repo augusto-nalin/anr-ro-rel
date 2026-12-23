@@ -1,6 +1,6 @@
-# ANR's Recipe Overlay (anr-ro)
+# ANR's Crafting Guide (anr-ro)
 
-Recipe overlay HUD for Minecraft 1.12.2 (Forge), driven by JEI, with optional
+Crafting guide HUD for Minecraft 1.12.2 (Forge), driven by JEI, with optional
 Just Enough Calculation integration. Keyboard-first: it sits on top of normal play
 and never opens a screen or grabs the mouse.
 
